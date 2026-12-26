@@ -59,6 +59,7 @@ export function apiRequest(method, path, payload, token, endpointName, opts = {}
   const params = {
     headers: buildHeaders(token, lang),
     tags: {
+      name: endpointName,
       endpoint: endpointName,
       flow,
       auth: token ? 'bearer' : 'none',
@@ -109,6 +110,7 @@ export function webRequest(path, endpointName) {
       Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
     },
     tags: {
+      name: endpointName,
       endpoint: endpointName,
       flow: 'web',
     },

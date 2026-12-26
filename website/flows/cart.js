@@ -61,7 +61,7 @@ export function runCartFlow(data) {
       }),
       {
         headers: buildHeaders(session.token, lang),
-        tags: { endpoint: 'cart_add', flow: 'cart', auth: 'bearer' },
+        tags: { name: 'cart_add', endpoint: 'cart_add', flow: 'cart', auth: 'bearer' },
       }
     );
 

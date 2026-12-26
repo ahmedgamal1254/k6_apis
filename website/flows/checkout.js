@@ -68,7 +68,7 @@ export function runCheckoutFlow(data) {
       }),
       {
         headers: buildHeaders(session.token, lang),
-        tags: { endpoint: 'cart_add', flow: 'checkout', auth: 'bearer' },
+        tags: { name: 'cart_add', endpoint: 'cart_add', flow: 'checkout', auth: 'bearer' },
       }
     );
 
@@ -148,7 +148,7 @@ export function runCheckoutFlow(data) {
       JSON.stringify(orderPayload),
       {
         headers: buildHeaders(session.token, lang),
-        tags: { endpoint: 'checkout_create', flow: 'checkout', auth: 'bearer' },
+        tags: { name: 'checkout_create', endpoint: 'checkout_create', flow: 'checkout', auth: 'bearer' },
       }
     );
 
